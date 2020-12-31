@@ -1,4 +1,3 @@
-# サーバ側
 ssh後DBに入るときに使う
 mysql -u root -p
 パスワード：mariadb
