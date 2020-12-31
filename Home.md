@@ -1,1 +1,5 @@
-Welcome to the softwea6 wiki!
+# JOGる!
+
+## クライアント側
+
+## サーバ側
