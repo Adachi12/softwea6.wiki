@@ -4,4 +4,4 @@
 
 ## サーバ側
 
-[サーバ側](https://github.com/Adachi12/softwea6/wiki/Client)
+[サーバ側](https://github.com/Adachi12/softwea6/wiki/server)
