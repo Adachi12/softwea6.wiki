@@ -64,7 +64,7 @@ jog_gは任意の記号定数であるが，他のヘッダファイルと重複
 |id|int|
 |login_name|char(11)|
 |pass|char(33)|
-|name|char(254)|
+|name|char(256)|
 |weight|double|
 |height|double|
 |age|int|
@@ -100,5 +100,5 @@ jog_gは任意の記号定数であるが，他のヘッダファイルと重複
 |Filed|Type|
 |-|-|
 |food|int|
-|food_name|char(254)|
+|food_name|char(256)|
 |food_calorie|int|
