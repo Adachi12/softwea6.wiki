@@ -102,3 +102,7 @@ jog_gは任意の記号定数であるが，他のヘッダファイルと重複
 |food|int|
 |food_name|char(256)|
 |food_calorie|int|
+
+
+## データベースアクセスについて
+
