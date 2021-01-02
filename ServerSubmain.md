@@ -35,7 +35,7 @@ submainのメインプロセスでは，まずユーザからのリクエスト�
 |access_target|int|
 |operation|int|
 
-REQUEST型の構造体をヘッダファイル内に定義してしまえば良いだろう．  
+request_queue型の構造体をヘッダファイル内に定義してしまえば良いだろう．  
 access_targetはenum型で定義する．順番は以下の通り．
 
 0. CALORIE_TABLE
