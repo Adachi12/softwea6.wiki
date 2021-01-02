@@ -38,10 +38,16 @@ submainのメインプロセスでは，まずユーザからのリクエスト�
 REQUEST型の構造体をヘッダファイル内に定義してしまえば良いだろう．  
 access_targetはenum型で定義する．順番は以下の通り．
 
-1. CALORIE_TABLE
-2. SAVED_ROUTE_TABLE
-3. USEDLOG_TABLE
-4. USER_TABLE
+0. CALORIE_TABLE
+1. SAVED_ROUTE_TABLE
+2. USEDLOG_TABLE
+3. USER_TABLE
+
+operationもenum型で定義する．
+
+0. select
+1. update
+2. insert
 
 ### レスポンスキューについて
 
