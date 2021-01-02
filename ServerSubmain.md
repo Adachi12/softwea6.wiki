@@ -34,6 +34,9 @@ submainのメインプロセスでは，まずユーザからのリクエスト�
 |ip|int(?)|
 |access_target|int|
 |operation|int|
+|data|void \*|
+
+dataについては，どの型の値が入るか分からないため，`void *`型としている．どの型が入っているかは，access_targetで特定できるので問題ないだろう．リクエストキューに入れる時には，`void *`型から適切な型にキャストする．取り出すときも同様で，一旦`void *`型として取り出した後，access_targetを見て適切な型にキャストする．
 
 request_queue型の構造体をヘッダファイル内に定義してしまえば良いだろう．  
 access_targetはenum型で定義する．順番は以下の通り．
