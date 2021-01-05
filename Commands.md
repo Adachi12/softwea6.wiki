@@ -59,3 +59,9 @@ ec2-user 23974 23973  0 12:56 pts/1    00:00:00 -bash
 ```
 $ kill -9 pid
 ```
+
+caster.cのコンパイル
+
+```
+gcc caster.c bin/calorie.o -lmysqlclient -L/usr/lib64/mysql
+```
