@@ -122,16 +122,17 @@ socketを使った通信の知識を少しばかり取り入れてきたので�
 
 * クライアント側からユーザ情報を取得する要求をする際は，1バイトのヘッダ，ユーザIDの順に送ること．
 * サーバ側からクライアント側へユーザ情報を返信する際は，次の順番で送信すること．
-    1. login_name
-    2. name
-    3. weight
-    4. height
-    5. age
-    6. sex
-    7. birth
-    8. goal_weight
-    9. goal_term
-    10. mail_address
+    1. id
+    2. login_name
+    3. name
+    4. weight
+    5. height
+    6. age
+    7. sex
+    8. birth
+    9. goal_weight
+    10. goal_term
+    11. mail_address
 
 ### UPDATE
 
