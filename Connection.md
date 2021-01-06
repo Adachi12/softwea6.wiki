@@ -137,18 +137,18 @@ socketを使った通信の知識を少しばかり取り入れてきたので�
 ### UPDATE
 
 * クライアント側からユーザ情報の変更を要求する際は，1バイトのヘッダ，新しいユーザ情報の順に送ること．新しいユーザ情報の順番は以下の通り．SELECTの返信とはパスワードを送るかどうかが異なるため注意．
-    0. user_id
-    1. login_name
-    2. pass
-    3. name
-    4. weight
-    5. height
-    6. age
-    7. sex
-    8. birth
-    9. goal_weight
-    10. goal_term
-    11. mail_address
+    1. user_id
+    2. login_name
+    3. pass
+    4. name
+    5. weight
+    6. height
+    7. age
+    8. sex
+    9. birth
+    10. goal_weight
+    11. goal_term
+    12. mail_address
 * サーバ側からは，データベースのアクセスに成功したか(0)失敗したか(1)を返す．
 
 ### INSERT
