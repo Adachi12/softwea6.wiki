@@ -17,3 +17,7 @@
 * caster.c
 * main.c
 * jogging.h
+
+## テスト項目
+
+### CALORIE_TABLE
