@@ -8,4 +8,12 @@
 * テスト実行．
 * 障害処理票を書く．
 
-## 
+## 断捨離
+
+* calorie.c
+* saved_route.c
+* usedlog.c
+* user.c
+* caster.c
+* main.c
+* jogging.h
