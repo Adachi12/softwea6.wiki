@@ -65,3 +65,13 @@ caster.cのコンパイル
 ```
 gcc caster.c bin/calorie.o -lmysqlclient -L/usr/lib64/mysql
 ```
+
+## データベースのコピー
+
+joggingをtest_dbにコピーするコマンド
+
+```
+$ mysqldump -u root -p jogging > jogging.dump.sql
+$ mysqladmin -u root -p create test_db
+$ mysql -u root -p test_db < jogging.dump.sql
+```
