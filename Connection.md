@@ -166,9 +166,11 @@ socketを使った通信の知識を少しばかり取り入れてきたので�
 1. SAVED_ROUTE_TABLE
 2. USEDLOG_TABLE
 3. USER_TABLE
+4. PASSWORD
 
 残ったYが操作について表しており，以下の値にそれぞれ対応する
 
 0. SELECT
 1. UPDATE
 2. INSERT
+3. PASSWORD
